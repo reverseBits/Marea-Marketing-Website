@@ -51,7 +51,7 @@ export default async function Home() {
             Understand <br />your cycle,<br /><em>not just track it.</em>
           </h1>
           <p className="hero-p r d2">
-            Discover how your energy, mood, symptoms, and daily habits connect to your menstrual cycle.
+            Discover how your energy, mood, sleep, and daily habits connect to your menstrual cycle.
           </p>
           <div className="hero-cta-group r d3">
             <div className="dl-btns hero-dl-btns">
@@ -263,7 +263,7 @@ export default async function Home() {
                 </svg>
               </div>
               <h4>On-device only</h4>
-              <p>Encrypted local database. Never uploaded.</p>
+              <p>Stored only on your phone. Never uploaded.</p>
             </div>
           </div>
 
@@ -446,6 +446,7 @@ export default async function Home() {
         <div className="ft-links">
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/data-deletion">Data Deletion</Link>
+          <Link href="/support">Support</Link>
         </div>
         <div>© 2026 Marea · Not a medical device · Not medical advice</div>
       </footer>
