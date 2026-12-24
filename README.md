@@ -1,6 +1,6 @@
 # Marea: Marketing Website
 
-Marketing site for **Marea**, a menstrual cycle tracking app built for India. Live at [marea.app](https://marea.app).
+Marketing site for **Marea**, a menstrual cycle tracking app built for India. Live at [trackwithmarea.com](https://trackwithmarea.com).
 
 Next.js 15 (App Router) with static export, deployed to Cloudflare Workers as static assets.
 
@@ -81,7 +81,7 @@ npx wrangler deploy    # uploads ./out to Cloudflare
 
 | Service | Used for | Where in code |
 |---------|----------|---------------|
-| Cloudflare | Hosting (Workers static assets) and DNS for `marea.app` | `wrangler.jsonc` |
+| Cloudflare | Hosting (Workers static assets) and DNS for `trackwithmarea.com` | `wrangler.jsonc` |
 | Mixpanel (EU data residency) | Page and click analytics | `lib/mixpanel.ts` |
 | Google Tag Manager and Analytics | Visit statistics, loaded only after the visitor accepts the cookie banner | `lib/analytics.ts` |
 | Google Forms | "Write to us" feedback form and iOS interest signup (embedded modals) | `app/page.tsx` |
