@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation'
 import { getArticleBySlug, getAllArticleSlugs, getAllArticles } from '@/lib/articles'
+import { SITE_URL } from '@/lib/site'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -72,10 +73,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     '@type': 'BlogPosting',
     headline: article.title,
     description: article.hook,
-    author: { '@type': 'Organization', name: 'Marea', url: 'https://marea.app' },
-    publisher: { '@type': 'Organization', name: 'Marea', url: 'https://marea.app' },
-    url: `https://marea.app/articles/${slug}`,
-    ...(article.image && { image: `https://marea.app/images/${article.image}` }),
+    author: { '@type': 'Organization', name: 'Marea', url: SITE_URL },
+    publisher: { '@type': 'Organization', name: 'Marea', url: SITE_URL },
+    url: `${SITE_URL}/articles/${slug}/`,
+    ...(article.image && { image: `${SITE_URL}/images/${article.image}` }),
     keywords: article.tags.join(', '),
     articleSection: article.category,
     timeRequired: `PT${article.readTime.replace(' min', 'M')}`,

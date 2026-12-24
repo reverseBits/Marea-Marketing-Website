@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
+import { SITE_URL } from '@/lib/site'
 import './globals.css'
 import { CookieConsent } from './components/CookieConsent'
 import MixpanelProvider from './components/MixpanelProvider'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://marea.app'),
+  metadataBase: new URL(SITE_URL),
   title: 'Marea: Know your cycle. Know yourself.',
   description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy. Built for India.',
   icons: {
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Marea: Know your cycle. Know yourself.',
     description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy. Built for India.',
-    url: 'https://marea.app',
+    url: SITE_URL,
     siteName: 'Marea',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Marea: Know your cycle. Know yourself.' }],
     type: 'website',
