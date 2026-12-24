@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
 
       <div className="page-wrap">
         <h1 className="page-title">Privacy Policy</h1>
-        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: September 3, 2026</p>
+        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: December 24, 2026</p>
 
         <section className="policy-section" id="overview">
           <h2>1. Overview</h2>
@@ -43,13 +43,11 @@ export default function PrivacyPolicyPage() {
           <h3>Data you enter into the App</h3>
           <p>Marea stores data you provide locally on your device, including:</p>
           <ul>
-            <li>Cycle start and end dates, cycle length, and period duration</li>
-            <li>Flow intensity logs</li>
-            <li>Symptom and mood entries</li>
-            <li>Daily notes</li>
-            <li>Habit logs</li>
-            <li>Streak count</li>
-            <li>Notification preferences and reminder times (stored locally)</li>
+            <li>Period start dates, cycle length, and period duration</li>
+            <li>Daily check-ins: sleep, mood, energy, stress, movement, hydration, and food quality</li>
+            <li>Streak count and the date of your last check-in</li>
+            <li>Notification preferences and reminder times</li>
+            <li>App settings, such as whether App Lock is on and whether you have dismissed a health reminder</li>
           </ul>
           <p>Menstrual and reproductive health data constitutes <strong>sensitive personal data</strong> under Indian law. Marea treats all data you enter with the highest level of protection.</p>
           <p><strong>This data never leaves your device.</strong> It is not uploaded to any server, not shared with any third party, and not accessible to us or anyone else.</p>
@@ -91,7 +89,7 @@ export default function PrivacyPolicyPage() {
           <p>All data stored by Marea is used solely to provide you with cycle predictions, insights, and reminders, entirely on your device. We have no access to this data and cannot use it for any other purpose.</p>
           <ul>
             <li>Cycle tracking and predictions - processed locally</li>
-            <li>Symptom pattern analysis - processed locally</li>
+            <li>Patterns across your cycles and daily check-ins - processed locally</li>
             <li>Reminders and notifications - triggered locally by your device</li>
           </ul>
           <p>We do <strong>not</strong> use your data for advertising, profiling, research, or any commercial purpose.</p>
@@ -122,10 +120,11 @@ export default function PrivacyPolicyPage() {
           <h3>Local notifications (flutter_local_notifications)</h3>
           <p>Marea uses the <code>flutter_local_notifications</code> library to schedule and deliver reminders on your device. This library operates entirely offline and makes no network requests. No notification content or timing data leaves your device.</p>
 
-          <p>The App holds no internet permission, contains no links to external websites, and makes no network requests of any kind.</p>
+          <h3>Links to websites and email</h3>
+          <p>The App makes no network requests of its own. It contains links, such as this Privacy Policy, article sources, and our support email address. When you tap one, it opens in your browser or email app, outside Marea. No data you have entered in the App is included. Websites you open have their own privacy practices, and our website uses analytics to measure visits.</p>
 
-          <h3>Google Play</h3>
-          <p>If you obtained Marea from Google Play, Google may independently collect aggregate crash, performance, and installation statistics under its own policies. This happens at the platform level, is outside our control, and is separate from the App, which itself transmits nothing.</p>
+          <h3>App stores</h3>
+          <p>If you obtained Marea from Google Play or the Apple App Store, Google or Apple may independently collect aggregate crash, performance, and installation statistics under their own policies. This happens at the platform level, is outside our control, and is separate from the App, which itself transmits nothing.</p>
         </section>
 
         <section className="policy-section" id="children">

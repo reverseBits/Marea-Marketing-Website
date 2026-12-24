@@ -29,7 +29,7 @@ export default function DataDeletionPage() {
 
       <div className="page-wrap">
         <h1 className="page-title">Data Deletion</h1>
-        <p className="page-meta">Last Updated: September 3, 2026</p>
+        <p className="page-meta">Last Updated: December 24, 2026</p>
 
         <section className="policy-section" id="overview">
           <h2>1. How Your Data Is Stored</h2>
@@ -83,9 +83,9 @@ export default function DataDeletionPage() {
           <h2>4. What Gets Deleted</h2>
           <p>Deleting the App or clearing its storage removes all data stored by Marea, including:</p>
           <ul>
-            <li>All cycle dates, period logs, and predictions</li>
-            <li>All daily log entries (symptoms, mood, flow, notes)</li>
-            <li>Habit logs and streak data</li>
+            <li>All period dates, cycle history, and predictions</li>
+            <li>All daily check-ins (sleep, mood, energy, stress, movement, hydration, food quality)</li>
+            <li>Streak data</li>
             <li>Onboarding settings (cycle length, period duration)</li>
             <li>Notification preferences and reminder times</li>
             <li>App lock settings</li>
