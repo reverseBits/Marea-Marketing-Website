@@ -1,3 +1,4 @@
+import { CookieSettingsButton } from './components/CookieConsent'
 import Link from 'next/link'
 import Image from 'next/image'
 import ClientScripts from './components/ClientScripts'
@@ -446,6 +447,7 @@ export default async function Home() {
         <div className="ft-links">
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/data-deletion">Data Deletion</Link>
+          <CookieSettingsButton />
         </div>
         <div>© 2026 Marea · Not a medical device · Not medical advice</div>
       </footer>

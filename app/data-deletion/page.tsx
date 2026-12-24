@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { CookieSettingsButton } from '../components/CookieConsent'
 
 export const metadata: Metadata = {
   title: 'Data Deletion | Marea',
@@ -115,6 +116,7 @@ export default function DataDeletionPage() {
             <li><Link href="/">Home</Link></li>
             <li><Link href="/privacy-policy">Privacy Policy</Link></li>
             <li><Link href="/data-deletion">Data Deletion</Link></li>
+            <li><CookieSettingsButton /></li>
           </ul>
           <p className="footer-copy">© 2026 Marea. All rights reserved.</p>
         </div>

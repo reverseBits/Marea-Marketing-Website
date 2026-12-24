@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { CookieSettingsButton } from '../components/CookieConsent'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Marea',
@@ -75,6 +76,14 @@ export default function PrivacyPolicyPage() {
 
           <h3>Automatic data collection</h3>
           <p>Marea does not use analytics SDKs, crash-reporting tools, advertising networks, or any background services that transmit data. The App operates entirely without an internet connection.</p>
+
+          <h3 id="website">This website</h3>
+          <p>The website trackwithmarea.com is separate from the App and cannot see anything you enter in the App. It uses these services to count visits:</p>
+          <ul>
+            <li><strong>Google Analytics</strong> - only if you accept in the cookie banner. It sets cookies and records the pages you visit, your approximate location, and your device and browser type. Advertising features are turned off. You can change your choice at any time from &ldquo;Cookie settings&rdquo; at the bottom of the home page.</li>
+            <li><strong>Mixpanel</strong> - records page views, articles read, and clicks on download buttons, using an identifier kept in your browser&apos;s storage. This data is sent to Mixpanel in the EU.</li>
+            <li><strong>Cloudflare Web Analytics</strong> - measures visits and page speed.</li>
+          </ul>
         </section>
 
         <section className="policy-section" id="data-usage">
@@ -196,6 +205,7 @@ export default function PrivacyPolicyPage() {
             <li><Link href="/">Home</Link></li>
             <li><Link href="/privacy-policy">Privacy Policy</Link></li>
             <li><Link href="/data-deletion">Data Deletion</Link></li>
+            <li><CookieSettingsButton /></li>
           </ul>
           <p className="footer-copy">© 2026 Marea. All rights reserved.</p>
         </div>
