@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import { CookieConsent } from './components/CookieConsent'
 import MixpanelProvider from './components/MixpanelProvider'
 
 export const metadata: Metadata = {
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <MixpanelProvider>{children}</MixpanelProvider>
+        <CookieConsent />
       </body>
     </html>
   )

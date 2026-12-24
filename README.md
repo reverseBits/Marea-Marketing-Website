@@ -83,6 +83,7 @@ npx wrangler deploy    # uploads ./out to Cloudflare
 |---------|----------|---------------|
 | Cloudflare | Hosting (Workers static assets) and DNS for `marea.app` | `wrangler.jsonc` |
 | Mixpanel (EU data residency) | Page and click analytics | `lib/mixpanel.ts` |
+| Google Tag Manager and Analytics | Visit statistics, loaded only after the visitor accepts the cookie banner | `lib/analytics.ts` |
 | Google Forms | "Write to us" feedback form and iOS interest signup (embedded modals) | `app/page.tsx` |
 | Google Play | Android download link | Landing page CTA |
 | Google Fonts | Web fonts | `app/layout.tsx` |
