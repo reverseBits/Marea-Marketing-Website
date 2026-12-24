@@ -446,7 +446,6 @@ export default async function Home() {
         <div className="ft-links">
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/data-deletion">Data Deletion</Link>
-          <Link href="/support">Support</Link>
         </div>
         <div>© 2026 Marea · Not a medical device · Not medical advice</div>
       </footer>

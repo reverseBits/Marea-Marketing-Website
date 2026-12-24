@@ -115,7 +115,6 @@ export default function DataDeletionPage() {
             <li><Link href="/">Home</Link></li>
             <li><Link href="/privacy-policy">Privacy Policy</Link></li>
             <li><Link href="/data-deletion">Data Deletion</Link></li>
-            <li><Link href="/support">Support</Link></li>
           </ul>
           <p className="footer-copy">© 2026 Marea. All rights reserved.</p>
         </div>
