@@ -78,8 +78,8 @@ export default function PrivacyPolicyPage() {
           <h3 id="website">This website</h3>
           <p>The website trackwithmarea.com is separate from the App and cannot see anything you enter in the App. It uses these services to count visits:</p>
           <ul>
-            <li><strong>Google Analytics</strong> - only if you accept in the cookie banner. It sets cookies and records the pages you visit, your approximate location, and your device and browser type. Advertising features are turned off. You can change your choice at any time from &ldquo;Cookie settings&rdquo; at the bottom of the home page.</li>
-            <li><strong>Mixpanel</strong> - records page views, articles read, and clicks on download buttons, using an identifier kept in your browser&apos;s storage. This data is sent to Mixpanel in the EU.</li>
+            <li><strong>Google Analytics</strong> - only if you accept in the cookie banner. It sets cookies and records the pages you visit, the buttons you click, whether a form was sent (never what you wrote), your approximate location, and your device and browser type. Advertising features are turned off. You can change your choice at any time from &ldquo;Cookie settings&rdquo; at the bottom of the home page.</li>
+            <li><strong>Mixpanel</strong> - records page views, articles read, button clicks, and whether a form was sent (never what you wrote), using an identifier kept in your browser&apos;s storage. This data is sent to Mixpanel in the EU.</li>
             <li><strong>Cloudflare Web Analytics</strong> - measures visits and page speed.</li>
           </ul>
         </section>

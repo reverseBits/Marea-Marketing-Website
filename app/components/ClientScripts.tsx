@@ -32,7 +32,10 @@ export default function ClientScripts() {
         if (!item) return
         const wasOpen = item.classList.contains('open')
         document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'))
-        if (!wasOpen) item.classList.add('open')
+        if (!wasOpen) {
+          item.classList.add('open')
+          track('faq_opened', { question: q.textContent })
+        }
       })
     })
 
@@ -62,12 +65,34 @@ export default function ClientScripts() {
     }, { threshold: 0.1 })
     document.querySelectorAll('.r').forEach(el => revealObs.observe(el))
 
+    /* ── Links and buttons marked with data-track ── */
+    const onTrackedClick = (e: MouseEvent) => {
+      const el = (e.target as Element).closest<HTMLElement>('[data-track]')
+      if (el) track('button_clicked', { button: el.dataset.track })
+    }
+    document.addEventListener('click', onTrackedClick)
+
+    /* ── Embedded Google Forms ── */
+    // The form loads when its modal first opens. We can't see inside it, but sending it loads
+    // Google's confirmation page, so the second load means the form was submitted.
+    const loadForm = (modalId: string, form: string) => {
+      const iframe = document.querySelector<HTMLIFrameElement>(`#${modalId} iframe`)
+      if (!iframe?.dataset.src || iframe.src) return
+      let loads = 0
+      iframe.addEventListener('load', () => {
+        loads += 1
+        if (loads === 2) track('form_submitted', { form })
+      })
+      iframe.src = iframe.dataset.src
+    }
+
     /* ── Feedback form modal ── */
     const openFeedback = (e: Event) => {
       e.preventDefault()
       document.getElementById('feedback-modal')?.classList.add('open')
       document.getElementById('feedback-modal-backdrop')?.classList.add('open')
       document.body.style.overflow = 'hidden'
+      loadForm('feedback-modal', 'feedback')
       track('feedback_modal_opened')
     }
     const closeFeedback = () => {
@@ -85,6 +110,7 @@ export default function ClientScripts() {
       document.getElementById('interest-modal')?.classList.add('open')
       document.getElementById('interest-modal-backdrop')?.classList.add('open')
       document.body.style.overflow = 'hidden'
+      loadForm('interest-modal', 'ios_interest')
       track('cta_clicked', { source })
       track('interest_modal_opened', { source })
     }
@@ -115,6 +141,7 @@ export default function ClientScripts() {
     return () => {
       window.removeEventListener('scroll', onScroll)
       document.removeEventListener('keydown', onKeydown)
+      document.removeEventListener('click', onTrackedClick)
       revealObs.disconnect()
     }
   }, [])

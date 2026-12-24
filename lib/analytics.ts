@@ -65,3 +65,12 @@ export function stopAnalytics() {
     }
   }
 }
+
+// Sends a click or form event to Google Analytics. Does nothing unless the visitor accepted.
+export function sendEvent(name: string, params: Record<string, unknown> = {}) {
+  const w = window as unknown as GtagWindow
+  if (!w.gtag || w[`ga-disable-${GA_ID}`]) return
+  // Google Analytics reads "source" as the traffic source, so the button's position is sent as "placement".
+  const { source, ...rest } = params
+  w.gtag('event', name, { ...rest, ...(source !== undefined && { placement: source }), send_to: GA_ID })
+}

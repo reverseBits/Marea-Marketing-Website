@@ -33,11 +33,11 @@ export default async function Home() {
           <span className="nav-wordmark">Marea</span>
         </Link>
         <ul className="nav-links" id="nav-links">
-          <li><a href="#ch-ritual">How it works</a></li>
-          <li><a href="#ch-privacy">Privacy</a></li>
-          <li><a href="#ch-learn">Learn</a></li>
-          <li><a href="#ch-faq">FAQ</a></li>
-          <li><a href="#ch-download" className="nav-cta">Download</a></li>
+          <li><a href="#ch-ritual" data-track="nav_how_it_works">How it works</a></li>
+          <li><a href="#ch-privacy" data-track="nav_privacy">Privacy</a></li>
+          <li><a href="#ch-learn" data-track="nav_learn">Learn</a></li>
+          <li><a href="#ch-faq" data-track="nav_faq">FAQ</a></li>
+          <li><a href="#ch-download" className="nav-cta" data-track="nav_download">Download</a></li>
         </ul>
         <button className="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -312,7 +312,7 @@ export default async function Home() {
           ))}
         </div>
         <div style={{ textAlign: 'center', marginTop: '2.5rem' }}>
-          <Link href="/articles" className="view-more-articles-btn">
+          <Link href="/articles" className="view-more-articles-btn" data-track="view_more_articles">
             View More Articles →
           </Link>
         </div>
@@ -418,7 +418,7 @@ export default async function Home() {
             <span className="ccc-sub">Found a bug? Love a feature? Have a wish? We read every single message.</span>
             <span className="ccc-action">Write to us →</span>
           </a>
-          <a href="https://instagram.com/trackwithmarea" target="_blank" rel="noopener noreferrer" className="cta-connect-card">
+          <a href="https://instagram.com/trackwithmarea" data-track="instagram" target="_blank" rel="noopener noreferrer" className="cta-connect-card">
             <div className="ccc-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.75)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" />
@@ -464,9 +464,8 @@ export default async function Home() {
         </div>
         <iframe
           className="fm-iframe"
-          src="https://docs.google.com/forms/d/e/1FAIpQLSd5Vn8CaGX0cF1u0lq8LewZiqS0m3J6B4HzH7bEFFHkTXyVFQ/viewform?embedded=true"
+          data-src="https://docs.google.com/forms/d/e/1FAIpQLSd5Vn8CaGX0cF1u0lq8LewZiqS0m3J6B4HzH7bEFFHkTXyVFQ/viewform?embedded=true"
           title="Feedback form"
-          loading="lazy"
         ></iframe>
       </div>
 
@@ -482,9 +481,8 @@ export default async function Home() {
         </div>
         <iframe
           className="fm-iframe"
-          src="https://docs.google.com/forms/d/e/1FAIpQLSdmFtDfRC6BxVz9rwajd55GNTXlE10XRk7k4ZNMu6dmkxWtsg/viewform?embedded=true"
+          data-src="https://docs.google.com/forms/d/e/1FAIpQLSdmFtDfRC6BxVz9rwajd55GNTXlE10XRk7k4ZNMu6dmkxWtsg/viewform?embedded=true"
           title="Interest form"
-          loading="lazy"
         ></iframe>
       </div>
     </>
