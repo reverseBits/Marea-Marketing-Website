@@ -964,6 +964,7 @@ button.btn-dark { border: none; cursor: pointer; font-family: inherit; }
   font-size: 1rem; color: var(--text-sub);
   line-height: 1.9; font-weight: 300; margin-bottom: .4rem;
 }
+.article-content a { color: var(--rose-dark); text-underline-offset: 2px; }
 .science-box {
   background: rgba(167,98,98,.06);
   border: 1px solid rgba(167,98,98,.16);
@@ -1557,6 +1558,7 @@ footer {
 .article-tag { font-size: .65rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--rose-dark); background: var(--rose-pale); padding: .22rem .65rem; border-radius: 100px; }
 .article-back { display: inline-flex; align-items: center; gap: .4rem; color: var(--rose-dark); text-decoration: none; font-size: .875rem; font-weight: 600; margin-bottom: 2rem; }
 .article-back:hover { color: var(--rose); }
+.article-content a { color: var(--rose-dark); text-underline-offset: 2px; }
 .science-box { background: rgba(167,98,98,.08); border: 1px solid rgba(167,98,98,.18); border-radius: 14px; padding: 1.2rem 1.4rem; margin: 1.5rem 0; }
 .science-box .label { font-size: .65rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--rose); margin-bottom: .5rem; }
 .takeaway-box { background: var(--rose-pale); border-radius: 14px; padding: 1.2rem 1.4rem; margin: 1.5rem 0; }

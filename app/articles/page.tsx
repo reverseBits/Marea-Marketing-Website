@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     description: 'Science-backed reads on menstrual health, hormones, cycle phases, nutrition, sleep, and more.',
   },
   alternates: {
-    canonical: '/articles',
+    canonical: '/articles/',
   },
 }
 

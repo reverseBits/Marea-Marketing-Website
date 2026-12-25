@@ -5,6 +5,7 @@ import { CookieSettingsButton } from '../components/CookieConsent'
 export const metadata: Metadata = {
   title: 'Privacy Policy | Marea',
   description: "Marea's Privacy Policy. Marea is a fully offline period tracking app that stores all data locally on your device.",
+  alternates: { canonical: '/privacy-policy/' },
 }
 
 export default function PrivacyPolicyPage() {
