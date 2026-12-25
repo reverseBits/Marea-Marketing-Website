@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
 
       <div className="page-wrap">
         <h1 className="page-title">Privacy Policy</h1>
-        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: December 24, 2026</p>
+        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: December 25, 2026</p>
 
         <section className="policy-section" id="overview">
           <h2>1. Overview</h2>
@@ -43,7 +43,7 @@ export default function PrivacyPolicyPage() {
           <h3>Data you enter into the App</h3>
           <p>Marea stores data you provide locally on your device, including:</p>
           <ul>
-            <li>Period start dates, cycle length, and period duration</li>
+            <li>Period start dates, cycle length, period duration, and whether you marked your cycle as irregular</li>
             <li>Daily check-ins: sleep, mood, energy, stress, movement, hydration, and food quality</li>
             <li>Streak count and the date of your last check-in</li>
             <li>Notification preferences and reminder times</li>
