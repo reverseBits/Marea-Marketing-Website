@@ -14,6 +14,9 @@ export async function generateStaticParams() {
   return slugs.map(slug => ({ slug }))
 }
 
+const formatDate = (iso: string) =>
+  new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const article = await getArticleBySlug(slug)
@@ -23,13 +26,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: article.hook,
     keywords: article.tags,
     alternates: {
-      canonical: `/articles/${slug}`,
+      canonical: `/articles/${slug}/`,
     },
     openGraph: {
       title: article.title,
       description: article.hook,
       type: 'article',
-      url: `/articles/${slug}`,
+      url: `/articles/${slug}/`,
+      publishedTime: article.published,
+      modifiedTime: article.updated ?? article.published,
       images: article.image ? [{ url: `/images/${article.image}`, alt: article.title }] : [],
       authors: ['Marea'],
       section: article.category,
@@ -68,11 +73,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
   const catClass = CAT_CLASS[article.category] ?? 'cat-cycle'
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
+  const articleLd = {
     '@type': 'BlogPosting',
     headline: article.title,
     description: article.hook,
+    datePublished: article.published,
+    dateModified: article.updated ?? article.published,
     author: { '@type': 'Organization', name: 'Marea', url: SITE_URL },
     publisher: { '@type': 'Organization', name: 'Marea', url: SITE_URL },
     url: `${SITE_URL}/articles/${slug}/`,
@@ -80,6 +86,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     keywords: article.tags.join(', '),
     articleSection: article.category,
     timeRequired: `PT${article.readTime.replace(' min', 'M')}`,
+  }
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      articleLd,
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Marea', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Articles', item: `${SITE_URL}/articles/` },
+          { '@type': 'ListItem', position: 3, name: article.title, item: `${SITE_URL}/articles/${slug}/` },
+        ],
+      },
+    ],
   }
 
   return (
@@ -132,6 +152,11 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
                 </span>
               ))}
               <span className="article-read-time">{article.readTime} read</span>
+              <span className="article-read-time">
+                {article.updated
+                  ? <>Updated <time dateTime={article.updated}>{formatDate(article.updated)}</time></>
+                  : <>Published <time dateTime={article.published}>{formatDate(article.published)}</time></>}
+              </span>
             </div>
 
             <h1>{article.title}</h1>
@@ -146,6 +171,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
             <MDXRemote source={article.content} />
             <div id="article-end-sentinel" />
+            <p>
+              This article is general information, not medical advice. If something worries you, speak to a doctor.
+            </p>
           </main>
 
           <aside className="article-sidebar">

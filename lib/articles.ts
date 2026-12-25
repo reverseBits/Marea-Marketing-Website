@@ -13,6 +13,8 @@ export interface ArticleMeta {
   category: string
   readTime: string
   image?: string
+  published: string
+  updated?: string
   content: string
 }
 
@@ -35,6 +37,8 @@ export async function getArticleBySlug(slug: string): Promise<ArticleMeta | null
     category: (data.category as string) ?? '',
     readTime: (data.readTime as string) ?? '8 min',
     image: data.image as string | undefined,
+    published: data.published as string,
+    updated: data.updated as string | undefined,
     content,
   }
 }

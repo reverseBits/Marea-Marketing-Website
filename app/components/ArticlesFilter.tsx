@@ -77,7 +77,8 @@ export default function ArticlesFilter() {
           >
             <div className="ac-banner">
               <img
-                src={`/images/${a.image}`}
+                src={`/images/${a.image.replace(/\.jpg$/, '-card.webp')}`}
+                loading="lazy"
                 alt={a.title}
                 className="ac-banner-img"
               />

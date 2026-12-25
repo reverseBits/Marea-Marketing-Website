@@ -3,7 +3,45 @@ import Link from 'next/link'
 import Image from 'next/image'
 import ClientScripts from './components/ClientScripts'
 import ArticleCard from './components/ArticleCard'
+import type { Metadata } from 'next'
 import { getAllArticles } from '@/lib/articles'
+import { PLAY_STORE_URL, SITE_URL } from '@/lib/site'
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: 'Marea',
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/icon-512.png`,
+      sameAs: [PLAY_STORE_URL, 'https://www.instagram.com/trackwithmarea'],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      name: 'Marea',
+      url: `${SITE_URL}/`,
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'MobileApplication',
+      name: 'Marea',
+      description: 'A private, offline period tracker. No account is needed and cycle data stays on the phone.',
+      operatingSystem: 'Android',
+      applicationCategory: 'HealthApplication',
+      url: `${SITE_URL}/`,
+      installUrl: PLAY_STORE_URL,
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+  ],
+}
 
 const FEATURED_SLUGS = [
   'four-cycle-phases',
@@ -19,6 +57,10 @@ export default async function Home() {
     .filter(Boolean) as typeof articles
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <ClientScripts />
 
       {/* ══ NAV ══ */}
@@ -94,19 +136,19 @@ export default async function Home() {
           <div className="phone-mockup-wrap">
             <div className="phone-float-inner">
               <Image
-                src="/images/home.png"
+                src="/images/home.webp"
                 className="hero-phone-img"
-                alt="Marea home screen showing luteal phase day 20"
+                alt="Marea home screen showing the menstrual phase, day 3 of 28"
                 width={320}
                 height={640}
                 priority
                 unoptimized
               />
               <div className="phone-badge pb-phase">
-                <span className="phone-badge-dot"></span> Luteal Phase
+                <span className="phone-badge-dot"></span> Menstrual Phase
               </div>
               <div className="phone-badge pb-day">
-                Day 20 of 28
+                Day 3 of 28
               </div>
               <div className="phone-badge pb-insight">
                 <span className="phone-badge-dot" style={{ background: 'var(--rose-light)' }}></span> Rest today
@@ -149,19 +191,19 @@ export default async function Home() {
         </div>
         <div className="screens-grid">
           <div className="screen-item r d1">
-            <Image src="/images/home.png" alt="Home dashboard showing phase and reflection" loading="lazy" width={200} height={400} unoptimized />
+            <Image src="/images/home.webp" alt="Home dashboard showing phase and reflection" loading="lazy" width={200} height={400} unoptimized />
             <span className="screen-caption">Home dashboard</span>
           </div>
           <div className="screen-item screen-center r d2">
-            <Image src="/images/cycle.png" alt="Cycle calendar with phase colors" loading="lazy" width={200} height={400} unoptimized />
+            <Image src="/images/cycle.webp" alt="Cycle calendar with phase colors" loading="lazy" width={200} height={400} unoptimized />
             <span className="screen-caption">Cycle calendar</span>
           </div>
           <div className="screen-item r d3">
-            <Image src="/images/habits.png" alt="Habits tracker with weekly averages" loading="lazy" width={200} height={400} unoptimized />
+            <Image src="/images/habits.webp" alt="Habits tracker with weekly averages" loading="lazy" width={200} height={400} unoptimized />
             <span className="screen-caption">Habit patterns</span>
           </div>
           <div className="screen-item r d4">
-            <Image src="/images/insights.png" alt="Insights: cycle patterns and habit correlations" loading="lazy" width={200} height={400} unoptimized />
+            <Image src="/images/insights.webp" alt="Insights: cycle patterns and habit correlations" loading="lazy" width={200} height={400} unoptimized />
             <span className="screen-caption">Insights</span>
           </div>
         </div>
@@ -171,7 +213,7 @@ export default async function Home() {
       <section id="ch-ritual">
         <div className="phone-wrap r">
           <Image
-            src="/images/dailylog.png"
+            src="/images/dailylog.webp"
             className="ritual-phone-img"
             alt="Daily log: Sleep, Mood, Energy, Stress check-in"
             loading="lazy"
@@ -217,7 +259,7 @@ export default async function Home() {
           </div>
           <div className="jny-phone-wrap r d2">
             <Image
-              src="/images/habits.png"
+              src="/images/habits.webp"
               className="jny-phone-img"
               alt="Habit insights in Marea app"
               loading="lazy"

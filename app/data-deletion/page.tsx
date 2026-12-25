@@ -5,6 +5,7 @@ import { CookieSettingsButton } from '../components/CookieConsent'
 export const metadata: Metadata = {
   title: 'Data Deletion | Marea',
   description: 'How to delete your Marea data. All data is stored locally on your device, no accounts, no servers.',
+  alternates: { canonical: '/data-deletion/' },
 }
 
 export default function DataDeletionPage() {

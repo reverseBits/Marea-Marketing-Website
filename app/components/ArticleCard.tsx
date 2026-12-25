@@ -36,7 +36,7 @@ export default function ArticleCard({ slug, title, hook, category, readTime, ima
       <div className="ac-banner">
         {image ? (
           <Image
-            src={`/images/${image}`}
+            src={`/images/${image.replace(/\.jpg$/, '-card.webp')}`}
             alt={title}
             fill
             className="ac-banner-img"
