@@ -127,7 +127,7 @@ export default async function Home() {
                 </div>
               </button>
             </div>
-            <p className="hero-note d4">Science-backed · Privacy-first · Built for India</p>
+            <p className="hero-note d4">Science-backed · Privacy-first · Works offline</p>
           </div>
         </div>
 
@@ -168,19 +168,19 @@ export default async function Home() {
         </blockquote>
         <div className="silence-stats">
           <div className="sstat r">
-            <span className="sstat-num">355M</span>
-            <div className="sstat-lbl">menstruating women in India</div>
+            <span className="sstat-num">2B+</span>
+            <div className="sstat-lbl">people menstruate every month</div>
           </div>
           <div className="sstat r d1">
             <span className="sstat-num">39%</span>
-            <div className="sstat-lbl">of schools offer menstrual health education</div>
+            <div className="sstat-lbl">of schools worldwide teach menstrual health</div>
           </div>
           <div className="sstat r d2">
-            <span className="sstat-num">88%</span>
-            <div className="sstat-lbl">of studies link stress to menstrual disruption</div>
+            <span className="sstat-num">800M</span>
+            <div className="sstat-lbl">are menstruating on any given day</div>
           </div>
         </div>
-        <p className="stats-source r d3">Office of the Registrar General of India &nbsp;·&nbsp; UNFPA India Menstrual Health Report &nbsp;·&nbsp; Meta-analysis of 41 studies (Gollenberg et al., 2010)</p>
+        <p className="stats-source r d3"><a href="https://www.unwomen.org/en/articles/explainer/period-poverty-why-millions-of-girls-and-women-cannot-afford-their-periods">UN Women</a> &nbsp;·&nbsp; <a href="https://www.who.int/news/item/28-05-2024-global-report-reveals-major-gaps-in-menstrual-health-and-hygiene-in-schools">WHO and UNICEF, 2024</a> &nbsp;·&nbsp; <a href="https://www.unfpa.org/menstrual-health">UNFPA</a></p>
       </section>
 
       {/* ══ APP SCREENS SHOWCASE ══ */}
@@ -379,7 +379,7 @@ export default async function Home() {
 
             <div className="faq-item">
               <div className="faq-q">Is Marea available on iPhone?</div>
-              <div className="faq-a">Marea is live on Android via Google Play. The iOS version is on the way, show your interest to be notified the moment it lands.</div>
+              <div className="faq-a">Marea is live on Android via Google Play. The iPhone app is coming soon. Show your interest and we will tell you when it lands.</div>
             </div>
 
             <div className="faq-item">
@@ -445,7 +445,7 @@ export default async function Home() {
               </button>
             </div>
 
-            <p className="cta-note r d4">Free · Privacy-first · Built for India</p>
+            <p className="cta-note r d4">Free · Privacy-first · Works offline</p>
           </div>
         </div>
 
