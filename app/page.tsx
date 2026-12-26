@@ -311,6 +311,14 @@ export default async function Home() {
           </div>
 
           <div className="priv-docs r d4">
+            <Link href="/private-period-tracker" className="priv-doc-link">
+              <div className="priv-doc-ico">🔒</div>
+              <div className="priv-doc-text">
+                <strong>Private Period Tracker</strong>
+                <span>What stays on your phone</span>
+              </div>
+              <span className="priv-doc-arrow">→</span>
+            </Link>
             <Link href="/privacy-policy" className="priv-doc-link">
               <div className="priv-doc-ico">📄</div>
               <div className="priv-doc-text">
@@ -487,6 +495,8 @@ export default async function Home() {
           <span className="ft-wm">Marea</span>
         </Link>
         <div className="ft-links">
+          <Link href="/private-period-tracker">Private Period Tracker</Link>
+          <Link href="/private-period-tracker-comparison">Compare Trackers</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
           <Link href="/data-deletion">Data Deletion</Link>
           <CookieSettingsButton />
