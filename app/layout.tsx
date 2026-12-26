@@ -7,7 +7,7 @@ import MixpanelProvider from './components/MixpanelProvider'
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: 'Marea: Know your cycle. Know yourself.',
-  description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy. Built for India.',
+  description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy.',
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Marea: Know your cycle. Know yourself.',
-    description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy. Built for India.',
+    description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy.',
     url: SITE_URL,
     siteName: 'Marea',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Marea: Know your cycle. Know yourself.' }],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Marea: Know your cycle. Know yourself.',
-    description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy. Built for India.',
+    description: 'Track your cycle with Marea. Science-backed insights, 60-second check-ins, complete privacy.',
     images: ['/images/og-image.png'],
   },
 }

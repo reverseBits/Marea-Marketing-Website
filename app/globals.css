@@ -1705,3 +1705,4 @@ footer {
 .ft-links .cookie-settings:hover { color: rgba(255,255,255,.85); }
 .footer-links .cookie-settings { font-size: .85rem; color: var(--text-muted); }
 .footer-links .cookie-settings:hover { color: var(--rose-dark); }
+.stats-source a { color: inherit; }

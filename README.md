@@ -1,6 +1,6 @@
 # Marea: Marketing Website
 
-Marketing site for **Marea**, a menstrual cycle tracking app built for India. Live at [trackwithmarea.com](https://trackwithmarea.com).
+Marketing site for **Marea**, a menstrual cycle tracking app. Live at [trackwithmarea.com](https://trackwithmarea.com).
 
 Next.js 15 (App Router) with static export, deployed to Cloudflare Workers as static assets.
 
