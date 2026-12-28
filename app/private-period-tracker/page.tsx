@@ -85,6 +85,7 @@ export default function PrivatePeriodTrackerPage() {
           <p>
             If you need sync or a backup, another tracker will suit you better. We compare
             {' '}<Link href="/private-period-tracker-comparison">eight period trackers</Link>, including where others beat Marea.
+            Coming from Flo? <Link href="/switch-from-flo">Copy your data before you delete anything</Link>.
           </p>
         </section>
 

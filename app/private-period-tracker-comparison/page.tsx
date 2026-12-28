@@ -258,6 +258,7 @@ export default function PrivatePeriodTrackerComparisonPage() {
             The order requires Flo to get users&apos; consent before sharing their health information.
           </p>
           <p><strong>Suits you if</strong> you want a very widely used app and accept that your data is held online. Its App Store page lists 21 languages.</p>
+          <p>Already on Flo and want to move? <Link href="/switch-from-flo">How to leave Flo and take your data with you</Link>.</p>
 
           <h2>Maya</h2>
           <p>
