@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <nav style={{ position: 'fixed', top: 0, left: 0, right: 0, zIndex: 200, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1.2rem 6vw', background: 'rgba(255,250,246,.95)', backdropFilter: 'blur(14px)', borderBottom: '1px solid rgba(167,98,98,.1)' }}>
+      <nav className="legal-nav">
         <Link href="/" className="nav-logo">
           <svg height="22" viewBox="175 428 705 157" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: 'auto', display: 'block' }}>
             <g transform="translate(109.5, 397.0) scale(1.15)">
@@ -21,16 +21,16 @@ export default function PrivacyPolicyPage() {
           </svg>
           <span className="nav-wordmark">Marea</span>
         </Link>
-        <ul className="nav-links" style={{ display: 'flex', gap: '2rem', listStyle: 'none', alignItems: 'center' }}>
-          <li><Link href="/" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--text-sub)', fontWeight: 400 }}>Home</Link></li>
-          <li><Link href="/privacy-policy" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--rose-dark)', fontWeight: 600 }}>Privacy Policy</Link></li>
-          <li><Link href="/data-deletion" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--text-sub)', fontWeight: 400 }}>Data Deletion</Link></li>
+        <ul className="legal-nav-links">
+          <li><Link href="/">Home</Link></li>
+          <li><Link href="/privacy-policy" aria-current="page">Privacy Policy</Link></li>
+          <li><Link href="/data-deletion">Data Deletion</Link></li>
         </ul>
       </nav>
 
       <div className="page-wrap">
         <h1 className="page-title">Privacy Policy</h1>
-        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: December 24, 2026</p>
+        <p className="page-meta">Effective Date: September 3, 2026 &nbsp;&nbsp;|&nbsp;&nbsp; Last Updated: December 30, 2026</p>
 
         <section className="policy-section" id="overview">
           <h2>1. Overview</h2>
@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
           <p>The website trackwithmarea.com is separate from the App and cannot see anything you enter in the App. It uses these services to count visits:</p>
           <ul>
             <li><strong>Google Analytics</strong> - only if you accept in the cookie banner. It sets cookies and records the pages you visit, the buttons you click, whether a form was sent (never what you wrote), your approximate location, and your device and browser type. Advertising features are turned off. You can change your choice at any time from &ldquo;Cookie settings&rdquo; at the bottom of the home page.</li>
-            <li><strong>Mixpanel</strong> - records page views, articles read, button clicks, and whether a form was sent (never what you wrote), using an identifier kept in your browser&apos;s storage. This data is sent to Mixpanel in the EU.</li>
+            <li><strong>Mixpanel</strong> - only if you accept in the cookie banner. It records page views, articles read, button clicks, and whether a form was sent (never what you wrote), using an identifier kept in your browser&apos;s storage. This data is sent to Mixpanel in the EU.</li>
             <li><strong>Cloudflare Web Analytics</strong> - measures visits and page speed.</li>
           </ul>
         </section>

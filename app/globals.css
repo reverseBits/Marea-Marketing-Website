@@ -212,6 +212,7 @@ button.btn-dark { border: none; cursor: pointer; font-family: inherit; }
     padding: 5rem 6vw 3rem;
     gap: 2rem;
   }
+  .hero-text { align-items: center; }
   .hero-p { max-width: 100%; margin: 0 auto 2.2rem; }
   .hero-cta-group { align-items: center; }
   .hero-actions { justify-content: center; }
@@ -1362,7 +1363,7 @@ footer {
   line-height: inherit;
 }
 .dl-btn:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,.35); }
-.dl-btn-apple  { background: white; color: var(--rose-dark); }
+.dl-btn-apple  { background: white; color: var(--rose-dark); border: 1.5px solid transparent; }
 .dl-btn-google { background: rgba(255,255,255,.12); color: white; border: 1.5px solid rgba(255,255,255,.28); }
 .dl-btn-text { display: flex; flex-direction: column; text-align: left; line-height: 1.3; }
 .dl-btn-sub  { font-size: .6rem;  opacity: .65; }
@@ -1373,15 +1374,13 @@ footer {
 }
 
 /* ── Store buttons on the light hero background ── */
-.hero-dl-btns { justify-content: flex-start; margin-bottom: 1rem; }
+.hero-dl-btns { margin-bottom: 1rem; }
+@media (min-width: 881px) { .hero-dl-btns { justify-content: flex-start; } }
 .hero-dl-btns .dl-btn:hover { box-shadow: 0 14px 34px rgba(122, 62, 62, .18); }
 .hero-dl-btns .dl-btn-apple  { background: var(--rose-dark); color: white; }
 .hero-dl-btns .dl-btn-google {
   background: transparent; color: var(--rose-dark);
   border: 1.5px solid var(--rose-light);
-}
-@media (max-width: 480px) {
-  .hero-dl-btns { align-items: flex-start; }
 }
 
 
@@ -1422,6 +1421,8 @@ footer {
 }
 .faq-item:hover { box-shadow: 0 6px 24px rgba(122,69,69,.08); }
 .faq-q {
+  width: 100%; background: none; border: 0;
+  font-family: inherit; line-height: inherit; text-align: left;
   padding: 1.2rem 1.5rem;
   font-size: .92rem; font-weight: 600;
   color: var(--text);
@@ -1439,14 +1440,16 @@ footer {
   transition: transform .22s;
 }
 .faq-item.open .faq-q::after { transform: rotate(45deg); }
+.faq-q:focus-visible { outline: 2px solid var(--rose-dark); outline-offset: -4px; border-radius: 16px; }
 .faq-a {
-  max-height: 0; overflow: hidden;
-  transition: max-height .32s ease, padding .32s ease;
+  max-height: 0; overflow: hidden; visibility: hidden;
+  transition: max-height .32s ease, padding .32s ease, visibility .32s;
   font-size: .87rem; color: var(--text-sub);
   line-height: 1.78; font-weight: 300;
   padding: 0 1.5rem;
 }
 .faq-item.open .faq-a {
+  visibility: visible;
   max-height: 200px;
   padding: 0 1.5rem 1.2rem;
 }
@@ -1567,6 +1570,22 @@ footer {
 /* ============================================================
    LEGAL PAGES (privacy-policy, data-deletion)
    ============================================================ */
+.legal-nav {
+  background: rgba(255,250,246,.95);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(167,98,98,.1);
+  flex-wrap: wrap; gap: .5rem 1rem;
+}
+.legal-nav-links { display: flex; gap: .5rem 2rem; list-style: none; align-items: center; }
+.legal-nav-links a { text-decoration: none; font-size: .875rem; color: var(--text-sub); }
+.legal-nav-links a:hover, .legal-nav-links a[aria-current] { color: var(--rose-dark); }
+.legal-nav-links a[aria-current] { font-weight: 600; }
+@media (max-width: 640px) {
+  .legal-nav { padding: .9rem 6vw .5rem; }
+  .legal-nav-links { width: 100%; gap: 0 1.4rem; }
+  .legal-nav-links a { display: inline-block; padding: .5rem 0; }
+}
+
 .page-wrap {
   max-width: 720px;
   margin: 0 auto;
@@ -1624,17 +1643,16 @@ footer {
 }
 .policy-section ol li {
   counter-increment: ol-counter;
-  display: flex;
-  align-items: baseline;
-  gap: .6rem;
+  position: relative;
+  padding-left: 1.8rem;
 }
 .policy-section ol li::before {
   content: counter(ol-counter) ".";
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--rose-dark);
-  flex-shrink: 0;
-  min-width: 1.2rem;
+  position: absolute; left: 0;
+  line-height: 1.55;
 }
 
 .policy-section li {

@@ -3,11 +3,13 @@
 const GTM_ID = 'GTM-TF7T9Q9H'
 const GA_ID = 'G-51VWXF0KDJ'
 
-// Google Analytics only loads after a visitor accepts. The choice is kept in this browser for
+// Google Analytics and Mixpanel only load after a visitor accepts. The choice is kept in this browser for
 // 6 months, then we ask again. Visitors can change it from "Cookie settings" in the footer.
 export type Consent = 'granted' | 'denied'
 
 const KEY = 'marea_cookie_consent'
+// Until version 2 the banner asked about Google Analytics only, so an older "yes" is asked again.
+const VERSION = 2
 const MAX_AGE_MS = 182 * 24 * 60 * 60 * 1000
 export const OPEN_CONSENT_EVENT = 'marea:cookie-settings'
 
@@ -15,8 +17,9 @@ type GtagWindow = Window & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) 
 
 export function readConsent(): Consent | null {
   try {
-    const { choice, at } = JSON.parse(localStorage.getItem(KEY) || '{}')
+    const { choice, at, v } = JSON.parse(localStorage.getItem(KEY) || '{}')
     if ((choice !== 'granted' && choice !== 'denied') || !(Date.now() - at < MAX_AGE_MS)) return null
+    if (choice === 'granted' && v !== VERSION) return null
     return choice
   } catch {
     return null
@@ -25,7 +28,7 @@ export function readConsent(): Consent | null {
 
 export function saveConsent(choice: Consent) {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ choice, at: Date.now() }))
+    localStorage.setItem(KEY, JSON.stringify({ choice, at: Date.now(), v: VERSION }))
   } catch {
     // Storage can be blocked. The choice then only applies to this page.
   }

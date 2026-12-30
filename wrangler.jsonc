@@ -1,5 +1,5 @@
 {
   "name": "marea",
   "compatibility_date": "2025-09-09",
-  "assets": { "directory": "./out" }
+  "assets": { "directory": "./out", "not_found_handling": "404-page" }
 }

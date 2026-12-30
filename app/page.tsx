@@ -376,27 +376,27 @@ export default async function Home() {
           <div className="faq-grid r d2">
 
             <div className="faq-item">
-              <div className="faq-q">Do I need to create an account?</div>
+              <button type="button" className="faq-q" aria-expanded="false">Do I need to create an account?</button>
               <div className="faq-a">No account, no email, no phone number required. Open the app and start tracking. Nothing is asked of you.</div>
             </div>
 
             <div className="faq-item">
-              <div className="faq-q">Does it work without internet?</div>
+              <button type="button" className="faq-q" aria-expanded="false">Does it work without internet?</button>
               <div className="faq-a">Works offline. All data stays on your device - no account required and no data transmitted externally.</div>
             </div>
 
             <div className="faq-item">
-              <div className="faq-q">Is Marea available on iPhone?</div>
+              <button type="button" className="faq-q" aria-expanded="false">Is Marea available on iPhone?</button>
               <div className="faq-a">Marea is live on Android via Google Play. The iPhone app is coming soon. Show your interest and we will tell you when it lands.</div>
             </div>
 
             <div className="faq-item">
-              <div className="faq-q">Can I delete all my data?</div>
+              <button type="button" className="faq-q" aria-expanded="false">Can I delete all my data?</button>
               <div className="faq-a">Yes, simply uninstall the app. All data lives on your device only, so uninstalling removes everything instantly.</div>
             </div>
 
             <div className="faq-item">
-              <div className="faq-q">Is Marea a medical app?</div>
+              <button type="button" className="faq-q" aria-expanded="false">Is Marea a medical app?</button>
               <div className="faq-a">No. Marea is a personal tracking tool, not a medical device. It helps you notice patterns in your own data. For medical concerns, speak to a doctor.</div>
             </div>
 
