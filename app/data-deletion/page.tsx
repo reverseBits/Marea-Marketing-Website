@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function DataDeletionPage() {
   return (
     <>
-      <nav style={{ position: 'fixed', top: 0, left: 0, right: 0, zIndex: 200, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '1.2rem 6vw', background: 'rgba(255,250,246,.95)', backdropFilter: 'blur(14px)', borderBottom: '1px solid rgba(167,98,98,.1)' }}>
+      <nav className="legal-nav">
         <Link href="/" className="nav-logo">
           <svg height="22" viewBox="175 428 705 157" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ width: 'auto', display: 'block' }}>
             <g transform="translate(109.5, 397.0) scale(1.15)">
@@ -21,10 +21,10 @@ export default function DataDeletionPage() {
           </svg>
           <span className="nav-wordmark">Marea</span>
         </Link>
-        <ul style={{ display: 'flex', gap: '2rem', listStyle: 'none', alignItems: 'center' }}>
-          <li><Link href="/" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--text-sub)', fontWeight: 400 }}>Home</Link></li>
-          <li><Link href="/privacy-policy" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--text-sub)', fontWeight: 400 }}>Privacy Policy</Link></li>
-          <li><Link href="/data-deletion" style={{ textDecoration: 'none', fontSize: '.875rem', color: 'var(--rose-dark)', fontWeight: 600 }}>Data Deletion</Link></li>
+        <ul className="legal-nav-links">
+          <li><Link href="/">Home</Link></li>
+          <li><Link href="/privacy-policy">Privacy Policy</Link></li>
+          <li><Link href="/data-deletion" aria-current="page">Data Deletion</Link></li>
         </ul>
       </nav>
 

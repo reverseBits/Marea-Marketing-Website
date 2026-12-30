@@ -5,10 +5,14 @@ import Link from 'next/link'
 import {
   OPEN_CONSENT_EVENT, readConsent, saveConsent, startAnalytics, stopAnalytics, type Consent,
 } from '@/lib/analytics'
+import { stopMixpanel, track } from '@/lib/mixpanel'
 
 function apply(choice: Consent | null) {
   if (choice === 'granted') startAnalytics()
-  else stopAnalytics()
+  else {
+    stopAnalytics()
+    stopMixpanel()
+  }
 }
 
 export function CookieConsent() {
@@ -28,13 +32,15 @@ export function CookieConsent() {
   const choose = (choice: Consent) => {
     saveConsent(choice)
     apply(choice)
+    // This page was opened before the visitor accepted, so it is counted now.
+    if (choice === 'granted') track('page_viewed', { path: window.location.pathname })
     setOpen(false)
   }
 
   return (
     <section className="cookie-banner" aria-label="Cookie consent">
       <p>
-        Can we use Google Analytics cookies to see how people use this website? They stay off unless you accept.
+        Can we use Google Analytics and Mixpanel to see how people use this website? They stay off unless you accept.
         This never includes anything you enter in the Marea app. <Link href="/privacy-policy#website">Privacy Policy</Link>
       </p>
       <div className="cookie-actions">

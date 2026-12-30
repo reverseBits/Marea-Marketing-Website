@@ -31,9 +31,13 @@ export default function ClientScripts() {
         const item = q.parentElement
         if (!item) return
         const wasOpen = item.classList.contains('open')
-        document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'))
+        document.querySelectorAll('.faq-item.open').forEach(i => {
+          i.classList.remove('open')
+          i.querySelector('.faq-q')?.setAttribute('aria-expanded', 'false')
+        })
         if (!wasOpen) {
           item.classList.add('open')
+          q.setAttribute('aria-expanded', 'true')
           track('faq_opened', { question: q.textContent })
         }
       })
