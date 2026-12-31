@@ -1,0 +1,28 @@
+# Addresses without the last slash move permanently (301). Cloudflare's own redirect is a temporary 307,
+# which made Google keep the address without the slash for some pages. Add a line for every new page.
+/articles /articles/ 301
+/data-deletion /data-deletion/ 301
+/privacy-policy /privacy-policy/ 301
+/private-period-tracker /private-period-tracker/ 301
+/private-period-tracker-comparison /private-period-tracker-comparison/ 301
+/switch-from-flo /switch-from-flo/ 301
+/articles/cervical-mucus /articles/cervical-mucus/ 301
+/articles/chocolate-cravings /articles/chocolate-cravings/ 301
+/articles/cycle-length-normal /articles/cycle-length-normal/ 301
+/articles/cycle-sync-exercise /articles/cycle-sync-exercise/ 301
+/articles/exam-week /articles/exam-week/ 301
+/articles/flow-colour /articles/flow-colour/ 301
+/articles/four-cycle-phases /articles/four-cycle-phases/ 301
+/articles/hydration-cycle /articles/hydration-cycle/ 301
+/articles/iron-deficiency /articles/iron-deficiency/ 301
+/articles/irregular-periods /articles/irregular-periods/ 301
+/articles/late-period-reasons /articles/late-period-reasons/ 301
+/articles/luteal-phase-crash /articles/luteal-phase-crash/ 301
+/articles/mood-cycle /articles/mood-cycle/ 301
+/articles/movement-day-1 /articles/movement-day-1/ 301
+/articles/ovulation-signs /articles/ovulation-signs/ 301
+/articles/period-pain-science /articles/period-pain-science/ 301
+/articles/pms-vs-pmdd /articles/pms-vs-pmdd/ 301
+/articles/skin-and-cycle /articles/skin-and-cycle/ 301
+/articles/skipping-breakfast /articles/skipping-breakfast/ 301
+/articles/sleep-and-cycle /articles/sleep-and-cycle/ 301
