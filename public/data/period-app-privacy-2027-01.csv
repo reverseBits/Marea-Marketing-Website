@@ -1,0 +1,50 @@
+app,maker,google_play_id,downloads_at_least,shows_ads,data_types_shared,first_types_shared,data_types_collected,first_types_collected,encrypted_in_transit,can_request_deletion,app_updated,checked
+Flo,Flo Health Inc.,org.iggymedia.periodtracker,100000000,no,0,,9,"Location, Personal info",yes,yes,2026-12-15,2027-01-01
+Period Calendar Period Tracker,Simple Design Ltd.,com.popularapp.periodcalendar,100000000,yes,0,,5,"Personal info, Health and fitness",yes,yes,2026-12-30,2027-01-01
+Clue,BioWink,com.clue.android,50000000,no,4,"Personal info, Health and fitness",5,"Personal info, Health and fitness",yes,yes,2026-12-17,2027-01-01
+Clover,Wachanga,com.wachanga.womancalendar,10000000,yes,6,"Location, Personal info",6,"Location, Personal info",yes,no,2026-12-29,2027-01-01
+Maya,Plackal Tech,in.plackal.lovecyclesfree,10000000,yes,3,"App activity, App info and performance, Device or other IDs",4,"Location, Personal info",yes,yes,2026-11-28,2027-01-01
+MeetYou,MEETYOU PTE.LTD.,com.meetyou.intl,10000000,no,0,,7,"Personal info, Financial info",no,yes,2026-12-11,2027-01-01
+Ovulation & Period Tracker,Leap Fitness Group,periodtracker.pregnancy.ovulationtracker,10000000,yes,0,,5,"Personal info, Health and fitness",yes,yes,2026-12-25,2027-01-01
+Period and Ovulation Tracker,SMSROBOT LTD,com.smsrobot.period,10000000,yes,4,"Personal info, App activity",2,"Personal info, Health and fitness",yes,yes,2026-09-03,2027-01-01
+Period Tracker,GP International LLC,com.period.tracker.lite,10000000,yes,1,App info and performance,8,"Personal info, Financial info",yes,yes,2026-10-19,2027-01-01
+Period Tracker and Calendar,SimpleInnovation,com.lbrc.PeriodCalendar,10000000,yes,0,,5,"Personal info, Health and fitness",yes,yes,2026-12-25,2027-01-01
+WomanLog,Pro Active App SIA,com.womanlog,10000000,yes,0,,0,,yes,yes,2026-12-16,2027-01-01
+Ladytimer,Vipos Apps,com.ladytimer.ovulationcalendar,5000000,yes,0,,2,"Personal info, Device or other IDs",yes,yes,2026-12-10,2027-01-01
+Premom,premom.com,premom.eh.com.ehpremomapp,5000000,no,7,"Location, Personal info",9,"Location, Personal info",yes,yes,2026-12-30,2027-01-01
+Clatch,MTS LAB LLC,ru.morizo.clatch,1000000,no,4,"Location, Personal info",3,"Personal info, App activity, App info and performance",yes,yes,2026-12-29,2027-01-01
+Eve,Glow Inc,com.glow.android.eve,1000000,yes,2,"App activity, App info and performance",7,"Location, Personal info",yes,yes,2026-04-30,2027-01-01
+Femometer,FEMOMETER LIMITED,com.bm.android.thermometer,1000000,yes,1,Device or other IDs,6,"Personal info, Financial info",no,yes,2024-09-14,2027-01-01
+Fertility Friend,Tamtris Web Services Inc.,com.tamtris.fertilityfriend,1000000,no,0,,5,"Personal info, Financial info",yes,yes,2026-12-29,2027-01-01
+Glow,Glow Inc,com.glow.android,1000000,no,2,"App activity, App info and performance",7,"Location, Personal info",yes,yes,2026-04-28,2027-01-01
+Natural Cycles,NaturalCycles AG,com.naturalcycles.cordova,1000000,no,0,,8,"Location, Personal info",yes,yes,2026-12-01,2027-01-01
+Ovia,Ovia Health,com.ovuline.fertility,1000000,no,2,"Health and fitness, App activity",6,"Location, Personal info",yes,yes,2026-12-14,2027-01-01
+Ovulation Tracker & Fertility,Inidam Leader,com.inidamleader.ovtracker,1000000,yes,4,"Location, App activity",7,"Location, Personal info",yes,yes,2026-12-03,2027-01-01
+Period and Ovulation Tracker,Living Better,com.brc.PeriodTrackerDiary,1000000,yes,0,,5,"Personal info, Health and fitness",yes,yes,2026-12-22,2027-01-01
+Period Tracker and Ovulation,DictionaryAndTranslator,com.period.tracker.menstrual.cycle.menses.calendar.ovulation,1000000,yes,1,Device or other IDs,0,,yes,no,2025-12-23,2027-01-01
+Stardust,Stardust App Inc,com.stardust.app,1000000,no,0,,3,"Financial info, App activity, Device or other IDs",yes,yes,2026-12-20,2027-01-01
+Bearable,Bearable,com.bearable,500000,no,4,"Location, Personal info",7,"Location, Personal info",yes,yes,2026-12-17,2027-01-01
+Femin,Ocean Float Mobile,life.femin.pregnancy.period,500000,yes,3,"App activity, App info and performance, Device or other IDs",3,"App activity, App info and performance, Device or other IDs",yes,not stated,2026-07-09,2027-01-01
+Ivy,Bellabeat Inc.,org.nanobit.perioddiary,500000,no,0,,3,"Personal info, Health and fitness, Device or other IDs",yes,yes,2026-10-23,2027-01-01
+Ovulation & Period Tracker,Magicfit Limited,femia.menstruationtracker.fertilityapp,500000,no,2,"Financial info, Device or other IDs",7,"Location, Personal info",yes,yes,2026-12-19,2027-01-01
+Aavia,Aavia,io.aavia.android,100000,yes,4,"Personal info, Messages",5,"Personal info, Health and fitness",yes,yes,2025-08-14,2027-01-01
+Bloom,SMSROBOT LTD,com.smsrobot.periodlite,100000,yes,4,"Personal info, App activity",2,"Personal info, Health and fitness",yes,yes,2026-09-03,2027-01-01
+drip,drip team,com.drip,100000,no,0,,0,,not stated,not stated,2026-12-31,2027-01-01
+Eshe,FEM HEALTH LIFE LTD,com.eshe.space,100000,no,4,"Location, Personal info",7,"Personal info, Health and fitness",yes,yes,2026-12-29,2027-01-01
+Euki,Euki,com.kollectivemobile.euki,100000,no,0,,0,,not stated,not stated,2026-12-24,2027-01-01
+FemVerse,Darwin Technology L.L.C,com.period.tracker.women.health.nutrition,100000,no,4,"Personal info, Health and fitness",0,,yes,yes,2026-10-27,2027-01-01
+Kindara,"Kindara, Inc.",com.kindara.pgap,100000,no,1,Financial info,6,"Personal info, Financial info",yes,yes,2026-12-18,2027-01-01
+luna,We Are luna,com.lunalife.luna,100000,no,0,,5,"Personal info, Messages",yes,yes,2026-12-22,2027-01-01
+Oky,UNICEF Digital Strategy,com.oky,100000,no,0,,2,"App activity, App info and performance",yes,yes,2026-11-17,2027-01-01
+Read Your Body,The Body Literacy Collective,co.bodyliteracy.readyourbody,100000,no,0,,3,"Personal info, Financial info, App info and performance",yes,yes,2026-09-01,2027-01-01
+Simpluna,"Omoidasu, Inc.",app.simpluna,100000,no,0,,8,"Location, Personal info",yes,yes,2026-12-28,2027-01-01
+Femo Health,Femometer PTE. LTD,com.femo.health,50000,no,1,Device or other IDs,6,"Personal info, Financial info",no,yes,2026-12-22,2027-01-01
+Belle,Belle Health Ai Technologies Ltd,co.bellehealth.bellehealth,10000,no,0,,5,"Personal info, Health and fitness",yes,yes,2026-12-25,2027-01-01
+Hormona,Hormona,com.hormona.hormonaapp,10000,no,2,"Location, Personal info",6,"Location, Personal info",yes,yes,2026-12-18,2027-01-01
+Periodical,Arno Welzel,de.arnowelzel.android.periodical,10000,no,0,,0,,not stated,not stated,2026-09-03,2027-01-01
+Cicle,Cicle,com.cicla.app,5000,yes,1,Device or other IDs,2,"App info and performance, Device or other IDs",yes,yes,2026-11-09,2027-01-01
+Moonly,"Flora Co., Ltd.",flora.period.tracker.fertility.female.health.calendar.ai.app,5000,no,3,"Health and fitness, App activity, App info and performance",0,,yes,yes,2026-12-11,2027-01-01
+Cykel,Marv Studios,com.cykel.tracker,1000,no,0,,2,"App activity, App info and performance",yes,yes,2026-07-26,2027-01-01
+PinkyBloom,Veronata,com.pinkybloom,1000,no,0,,7,"Personal info, Financial info",yes,yes,2027-01-01,2027-01-01
+Private Period Tracker & Cycle,Patrick Schad,com.tidelle.app,1000,no,0,,0,,not stated,not stated,2026-12-12,2027-01-01
+Marea,reverseBits Tech LLP,com.trackwithmarea.app,100,no,0,,0,,not stated,not stated,2026-09-03,2027-01-01

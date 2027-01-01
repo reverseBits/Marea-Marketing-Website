@@ -189,7 +189,7 @@ export default function PrivatePeriodTrackerComparisonPage() {
             We read each app&apos;s store page and its privacy or help pages, plus published tests by Mozilla, Privacy International
             and SFLC.in, a digital rights group. We did not run our own tests on the other apps. We chose three widely installed apps,
             the tracker built into every iPhone, and four small apps that say they keep your data on your phone. There are many more
-            period trackers than these eight.
+            period trackers than these eight, and <Link href="/period-app-privacy-study">we list what 48 of them say about your data</Link>.
           </p>
         </section>
 
