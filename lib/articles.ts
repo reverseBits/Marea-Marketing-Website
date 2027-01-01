@@ -7,6 +7,8 @@ const articlesDir = path.join(process.cwd(), 'content/articles')
 export interface ArticleMeta {
   slug: string
   title: string
+  // Title shown in search results, when it should differ from the headline on the page.
+  seoTitle?: string
   hook: string
   tldr?: string
   tags: string[]
@@ -31,6 +33,7 @@ export async function getArticleBySlug(slug: string): Promise<ArticleMeta | null
   return {
     slug,
     title: data.title as string,
+    seoTitle: data.seoTitle as string | undefined,
     hook: data.hook as string,
     tldr: data.tldr as string | undefined,
     tags: (data.tags as string[]) ?? [],
