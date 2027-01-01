@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { CookieSettingsButton } from '../components/CookieConsent'
 import PlayStoreLink from '../components/PlayStoreLink'
 import { apps, CHECKED, type AppPrivacy } from '@/lib/period-app-privacy'
+import { differences } from '@/lib/period-app-policy-differences'
 
 const ours = apps.find(a => a.name === 'Marea')!
 const others = apps.filter(a => a !== ours)
@@ -68,7 +69,8 @@ export default function PeriodAppPrivacyStudyPage() {
         <section className="policy-section">
           <p>
             <strong>{sharing} of {TOTAL} period apps say on Google Play that they may share data with other companies.</strong> Only{' '}
-            {neither.length} say they share nothing and collect nothing.
+            {neither.length} say they share nothing and collect nothing. For <strong>{differences.length} of {TOTAL}</strong>, the app&apos;s own privacy policy
+            says something different.
           </p>
           <p>
             We make Marea, another period app, so we have an interest in this. Marea is not in any of the numbers. It has its own row at the
@@ -82,8 +84,42 @@ export default function PeriodAppPrivacyStudyPage() {
             <li><strong>{withAds}</strong> show ads.</li>
             <li><strong>{notEncrypted.length}</strong> say data isn&apos;t encrypted: {names(notEncrypted)}.</li>
             <li><strong>{noDeletion.length}</strong> say data can&apos;t be deleted: {names(noDeletion)}.</li>
-            <li><strong>{neither.length}</strong> say they share nothing and collect nothing: {names(neither)}.</li>
+            <li><strong>{neither.length}</strong> say they share nothing and collect nothing: {names(neither)}. WomanLog&apos;s privacy policy says it does collect data if you make an account.</li>
           </ul>
+        </section>
+
+        <section className="policy-section">
+          <h2>Where the label and the privacy policy differ</h2>
+          <p>
+            We also opened the privacy policy of every app on {CHECKED}. For {differences.length} of {TOTAL}, it doesn&apos;t match the Google Play label. We
+            can&apos;t tell which of the two is right, or why they differ. One may be out of date, and some policies cover several apps or a website too.
+          </p>
+          <div className="compare-scroll" role="region" aria-label="Apps whose label and privacy policy differ" tabIndex={0}>
+            <table className="compare-table">
+              <thead>
+                <tr><th scope="col">App and maker</th><th scope="col">Google Play label</th><th scope="col">Privacy policy</th></tr>
+              </thead>
+              <tbody>
+                {differences.map(d => {
+                  const app = apps.find(a => a.id === d.id)!
+                  return (
+                    <tr key={d.id}>
+                      <th scope="row">
+                        <a href={play(d.id)} style={{ color: 'inherit' }}>{app.name}</a>
+                        {app.maker !== app.name && <span style={{ display: 'block', fontWeight: 400, fontSize: '.8em' }}>{app.maker}</span>}
+                      </th>
+                      <td>{d.label}</td>
+                      <td>{d.policy}. <a href={d.url}>Read it</a></td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            We left out differences that Google&apos;s rules can explain, such as sharing you agreed to. An app that isn&apos;t listed here
+            hasn&apos;t passed a test. We found no clear difference in the parts we compared.
+          </p>
         </section>
 
         <section className="policy-section">
@@ -161,7 +197,8 @@ export default function PeriodAppPrivacyStudyPage() {
             <li><span>We copied what the Data safety summary says. It names the first types of data and counts the rest. The full list is under &ldquo;See details&rdquo; on each page.</span></li>
           </ol>
           <p>
-            A program read the pages. We did not install or test these apps, and we did not compare the labels with each privacy policy.
+            A program read the Google Play pages twice, with the same result. We then searched each privacy policy for what it says about collecting,
+            sharing, location, encryption and deletion, and read each difference a second time. We did not install or test these apps.
           </p>
         </section>
 
