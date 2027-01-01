@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import ArticleCard from '@/app/components/ArticleCard'
+import PlayStoreLink from '@/app/components/PlayStoreLink'
 import ArticleTracker from '@/app/components/ArticleTracker'
 import TableOfContents from '@/app/components/TableOfContents'
 
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = await getArticleBySlug(slug)
   if (!article) return {}
   return {
-    title: `${article.title} | Marea`,
+    title: `${article.seoTitle ?? article.title} | Marea`,
     description: article.hook,
     keywords: article.tags,
     alternates: {
@@ -171,6 +172,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
             <MDXRemote source={article.content} />
             <div id="article-end-sentinel" />
+            <div className="takeaway-box">
+              <span className="label">Track your cycle privately</span>
+              <p>
+                Marea is a free period tracker for Android. It works offline and keeps your cycle data on your phone.{' '}
+                <PlayStoreLink source="article_end">Get Marea on Google Play</PlayStoreLink>, read{' '}
+                <Link href="/private-period-tracker/">how Marea keeps your data private</Link>, or see{' '}
+                <Link href="/private-period-tracker-comparison/">how private period trackers compare</Link>.
+              </p>
+            </div>
             <p>
               This article is general information, not medical advice. If something worries you, speak to a doctor.
             </p>

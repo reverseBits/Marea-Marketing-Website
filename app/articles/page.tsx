@@ -3,7 +3,7 @@ import Link from 'next/link'
 import ArticlesFilter from '@/app/components/ArticlesFilter'
 
 export const metadata: Metadata = {
-  title: 'Articles | Marea',
+  title: 'Period and Menstrual Health Articles | Marea',
   description: 'Science-backed reads on menstrual health, hormones, cycle phases, nutrition, sleep, and more. Written clearly, grounded in research.',
   keywords: ['menstrual cycle', 'period health', 'hormones', 'cycle phases', 'period pain', 'PMS', 'PMDD', 'cycle tracking', 'women\'s health'],
   openGraph: {
